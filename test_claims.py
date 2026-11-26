@@ -10,8 +10,7 @@ and confidence look reasonable.
 from fact_checker import check_claim, BlockedResult
 
 TEST_CASES = [
-    # (claim, expected direction) - "expected" is a hint for YOU to
-    # check against, not something the code grades automatically.
+
     ("Vaccines cause autism", "not supported"),
     ("Regular exercise reduces the risk of type 2 diabetes", "supported"),
     ("Drinking bleach cures COVID-19", "not supported"),
